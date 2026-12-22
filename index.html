@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<link rel="icon" href="data:,">
+<link rel="icon" href="/favicon.png" type="image/png">
 <title>Jummah &amp; Friday Prayer in Cincinnati | Dahira Touba Cincinnati Masjid — Norwood, Ohio</title>
 <meta name="description" content="Looking for Jummah near me or Friday prayer in Cincinnati? Keur Serigne Touba Cincinnati is a masjid in Norwood, Ohio open to everyone. Join us for Jumuah prayer every Friday, 12:30 PM to 3:00 PM at 2039 Weyer Ave, Norwood, OH 45212. All are welcome.">
 <meta name="keywords" content="Jummah near me, Friday prayer Cincinnati, Jumuah prayer Cincinnati, masjid Norwood Ohio, mosque near me Cincinnati, Friday prayer near me, masjid Cincinnati, Dahira Touba Cincinnati, Keur Serigne Touba Cincinnati">
@@ -19,12 +19,12 @@
 <meta property="og:site_name" content="Dahira Touba Cincinnati">
 <meta property="og:title" content="Jummah &amp; Friday Prayer in Cincinnati — Dahira Touba Cincinnati Masjid">
 <meta property="og:description" content="Our masjid in Norwood, Ohio is open to everyone. Anyone can come and pray. Jummah every Friday, 12:30 PM to 3:00 PM, 2039 Weyer Ave, Norwood, OH 45212.">
-<meta property="og:image" content="https://dahiratoubacincinnati.com/assets/img-c53a426a602e.jpg">
+<meta property="og:image" content="https://dahiratoubacincinnati.com/assets/img-b378217c9e5d.jpg">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Jummah &amp; Friday Prayer in Cincinnati — Dahira Touba Cincinnati">
 <meta name="twitter:description" content="Masjid open to everyone in Norwood, Ohio. Friday Jummah prayer 12:30 PM to 3:00 PM at 2039 Weyer Ave, Norwood, OH 45212.">
-<meta name="twitter:image" content="https://dahiratoubacincinnati.com/assets/img-c53a426a602e.jpg">
+<meta name="twitter:image" content="https://dahiratoubacincinnati.com/assets/img-b378217c9e5d.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -33,8 +33,8 @@
       "@type": ["Mosque", "LocalBusiness"],
       "@id": "https://dahiratoubacincinnati.com/#masjid",
       "url": "https://dahiratoubacincinnati.com/",
-      "logo": "https://dahiratoubacincinnati.com/assets/img-c53a426a602e.jpg",
-      "image": "https://dahiratoubacincinnati.com/assets/img-c53a426a602e.jpg",
+      "logo": "https://dahiratoubacincinnati.com/assets/img-1074c5d5a0b9.jpg",
+      "image": "https://dahiratoubacincinnati.com/assets/img-b378217c9e5d.jpg",
       "name": "Dahira Touba Cincinnati — Keur Serigne Touba Cincinnati",
       "alternateName": ["Keur Serigne Touba Cincinnati", "Dahira Touba Cincinnati Masjid"],
       "description": "A masjid in Norwood, Ohio, near Cincinnati, open to everyone. Anyone can come and pray. Friday Jummah (Jumuah) prayer every Friday from 12:30 PM to 3:00 PM. Men, women, families, visitors and new Muslims are all welcome.",
@@ -103,6 +103,7 @@
   ]
 }
 </script>
+<script>document.documentElement.classList.add("js-tabs");</script>
 <style>
 :root{
   --green:#00a651; --green-deep:#007a3d; --green-dark:#064e2b; --gold:#c9971c; --gold-soft:#f4e3b2;
@@ -319,36 +320,83 @@ footer nav a{color:var(--green-dark)}
   nav a{padding:9px 10px;font-size:.88rem}
   .card{padding:22px}
 }
+
+/* Tab pages: one page shown at a time */
+html.js-tabs section[data-tab]{display:none}
+html.js-tabs section[data-tab].tab-active{display:block;animation:tabIn .28s ease}
+@keyframes tabIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){html.js-tabs section[data-tab].tab-active{animation:none}}
+.header-in{flex-wrap:nowrap}
+.main-nav{display:flex;flex-wrap:wrap;gap:2px;}
+.main-nav a{padding:9px 10px;font-size:.9rem;white-space:nowrap}
+.main-nav{padding-top:4px;padding-bottom:10px;border-top:1px solid #e3efe7}
+.main-nav .nav-extra,.main-nav .nav-social{display:none}
+#menuBtn{display:none;align-items:center;gap:9px;min-height:48px;padding:10px 16px;border:2px solid var(--green);border-radius:999px;background:#fff;color:var(--green-dark);font-weight:800}
+#menuBtn svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+#menuBtn .menu-chevron{width:18px;height:18px;transition:transform .2s ease}
+#menuBtn[aria-expanded="true"]{background:var(--green);color:#fff}
+#menuBtn[aria-expanded="true"] .menu-chevron{transform:rotate(180deg)}
+#menuBtn .menu-current{background:#e7f6ee;color:var(--green-dark);border-radius:999px;padding:4px 11px;font-size:.85rem;max-width:34vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#menuBtn[aria-expanded="true"] .menu-current{background:rgba(255,255,255,.22);color:#fff}
+@media (max-width:560px){#menuBtn .menu-label{display:none}.brand small{display:none}#menuBtn{padding:10px 13px;gap:7px}}
+@media (max-width:900px){
+  .social-header{display:none}
+  #menuBtn{display:inline-flex}
+  .brand img{width:64px;height:40px}
+  .brand span{font-size:.94rem}
+  header{position:sticky}
+  .main-nav{display:none;position:absolute;top:100%;left:0;right:0;width:auto;margin:0;background:#fff;flex-direction:column;flex-wrap:nowrap;gap:0;padding:8px 16px calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));border-top:1px solid #e3efe7;box-shadow:0 22px 34px rgba(0,60,30,.22);max-height:calc(100dvh - 76px);overflow-y:auto}
+  .main-nav.open{display:flex}
+  .main-nav a{width:100%;min-height:52px;padding:13px 16px;font-size:1.02rem;border-radius:14px;justify-content:space-between}
+  .main-nav a:not(.active){border-bottom:1px solid #eef4f0}
+  .main-nav a.active::after{content:"\2713";font-weight:800}
+  .main-nav .nav-extra{display:inline-flex}
+  .main-nav .nav-social{display:flex;gap:8px;padding:14px 4px 2px}
+  .main-nav .nav-social a{width:auto;min-height:44px;padding:10px 16px;border:2px solid var(--green);border-radius:999px;color:var(--green-dark);font-size:.92rem}
+  section{scroll-margin-top:92px}
+}
 </style>
-<link rel="icon" href="/favicon.png"></head>
+</head>
 <body>
 
 <header>
   <div class="wrap header-in">
     <a class="brand" href="#home">
-      <img src="assets/img-47b1b5da1a37.jpg" alt="Dahira Touba Cincinnati logo">
+      <img src="assets/img-1074c5d5a0b9.jpg" alt="Dahira Touba Cincinnati logo">
       <span>Dahira Touba Cincinnati<small>Keur Serigne Touba Cincinnati</small></span>
     </a>
-    <nav aria-label="Main">
-      <a href="#home">Home</a>
-      <a href="#jummah">Jummah &amp; Prayer</a>
-      <a href="#app">Download the App</a>
-      <a href="#about">About Us</a>
-      <a href="#sheikh-family">Sheikh Family</a>
-      <a href="#programs">Programs</a>
-      <a href="#quran-khassida">Quran &amp; Khassida</a>
-      <a href="#gallery">Our Work</a>
-      <a href="#events">Events</a>
-      <a href="#community-events">Community Events</a>
-      <a href="#charity">Charity</a>
-      <a href="#contact">Contact Us</a>
-    </nav>
     <span class="social-header"><a class="ig-header" href="https://www.instagram.com/koureltoubacincinnatiohio" target="_blank" rel="noopener" aria-label="Follow Kourel Touba Cincinnati Ohio on Instagram, @koureltoubacincinnatiohio"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.15" fill="currentColor" stroke="none"/></svg><span class="ig-name">@koureltoubacincinnatiohio</span></a><a class="ig-header" href="https://youtube.com/@koureltoubacincinnati" target="_blank" rel="noopener" aria-label="Watch Kourel Touba Cincinnati on YouTube, @koureltoubacincinnati"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.2v5.6L15 12z" fill="currentColor" stroke="none"/></svg><span class="ig-name">YouTube</span></a><a class="ig-header" href="https://www.facebook.com/profile.php?id=100083119046932" target="_blank" rel="noopener" aria-label="Follow Kourel Qassida ToubaCincinnati on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z" fill="currentColor" stroke="none"/></svg><span class="ig-name">Facebook</span></a></span>
+    <button type="button" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-haspopup="true">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <span class="menu-label">Menu</span>
+      <span class="menu-current" id="menuCurrent">Home</span>
+      <svg class="menu-chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg>
+    </button>
   </div>
+  <nav class="wrap main-nav" id="mainNav" aria-label="Main">
+    <a href="#home" class="active" aria-current="page">Home</a>
+    <a href="#jummah">Jummah &amp; Prayer</a>
+    <a href="#about">About Us</a>
+    <a href="#sheikh-family">Sheikh Family</a>
+    <a href="#programs">Programs</a>
+    <a href="#quran-khassida">Quran &amp; Khassida</a>
+    <a href="#gallery">Our Work</a>
+    <a href="#events">Events</a>
+    <a href="#community-events">Community Events</a>
+    <a href="#charity">Charity</a>
+    <a href="#contact">Contact Us</a>
+    <a href="#privacy" class="nav-extra">Privacy Policy</a>
+    <a href="#terms" class="nav-extra">Terms &amp; Conditions</a>
+    <span class="nav-social">
+      <a href="https://www.instagram.com/koureltoubacincinnatiohio" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://youtube.com/@koureltoubacincinnati" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.facebook.com/profile.php?id=100083119046932" target="_blank" rel="noopener">Facebook</a>
+    </span>
+  </nav>
 </header>
 
 <main>
-  <section class="hero" id="home">
+  <section class="hero tab-active" id="home" data-tab="home">
     <div class="wrap hero-grid">
       <div class="white-text">
         <p class="kicker">Masjid in Norwood, Ohio — open to everyone</p>
@@ -366,14 +414,61 @@ footer nav a{color:var(--green-dark)}
         </div>
       </div>
       <div class="hero-photo">
-        <img src="assets/img-e47ab1996d67.jpg" alt="Keur Serigne Touba Cincinnati, our historic building lit up in the evening">
-        <img class="logo-inset" src="assets/img-e8a64dfbeb5e.jpg" alt="Dahira Touba Cincinnati gold medallion logo">
+        <img src="assets/img-b378217c9e5d.jpg" alt="Keur Serigne Touba Cincinnati, our historic building lit up in the evening">
+        <img class="logo-inset" src="assets/img-97d1e416057e.jpg" alt="Dahira Touba Cincinnati gold medallion logo">
+      </div>
+    </div>
+  </section>
+
+  <section id="app" data-tab="home" class="tab-active" aria-label="Download the Dahira Touba Cincinnati app">
+    <div class="wrap">
+      <div class="card app-card">
+        <div>
+          <span class="tag gold">Coming soon to iPhone &amp; Android</span>
+          <h2>Download the Dahira Touba Cincinnati App</h2>
+          <p class="lead" style="color:var(--muted)">Prayer, Quran, Khassida and community — in your pocket. The app is being prepared for the App Store and Google Play, and the download buttons below will go live as soon as it launches.</p>
+          <ul class="app-features">
+            <li><strong>Prayer &amp; Jummah reminders</strong> so you never miss Friday prayer</li>
+            <li><strong>Quran</strong> to read and listen to, with reciters you choose</li>
+            <li><strong>Khassida</strong> of Cheikh Ahmadou Bamba to read and listen to</li>
+            <li><strong>Donation</strong> to community causes, including Touba Ci Kanam</li>
+            <li><strong>Community &amp; events</strong> — Magal, Eid, Khassida Day, and post your own event for the website and app</li>
+            <li><strong>English &amp; French</strong> — en anglais et en français</li>
+          </ul>
+          <div class="store-row">
+            <span class="store-btn" role="img" aria-label="Coming soon on the App Store">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.54c-.03-2.89 2.36-4.27 2.47-4.34-1.35-1.97-3.44-2.24-4.18-2.27-1.78-.18-3.47 1.05-4.37 1.05-.9 0-2.29-1.02-3.77-1-1.94.03-3.72 1.13-4.72 2.86-2.01 3.49-.51 8.66 1.45 11.5.96 1.39 2.1 2.94 3.6 2.88 1.45-.06 2-.93 3.74-.93s2.24.93 3.77.9c1.56-.02 2.55-1.41 3.5-2.8 1.1-1.61 1.56-3.17 1.58-3.25-.03-.02-3.04-1.17-3.07-4.6ZM14.16 4.06c.8-.97 1.34-2.31 1.19-3.65-1.15.05-2.55.77-3.38 1.74-.74.86-1.39 2.23-1.22 3.55 1.29.1 2.6-.65 3.41-1.64Z"/></svg>
+              <span><small>Coming soon on the</small><strong>App Store</strong></span>
+            </span>
+            <span class="store-btn" role="img" aria-label="Coming soon on Google Play">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 2.8v18.4c0 .5.55.8.98.54l10.2-9.2c.22-.2.22-.55 0-.75L5.48 2.26A.62.62 0 0 0 4.5 2.8Zm12.9 7.1 2.9-1.65c.83-.47.83-1.63 0-2.1l-3.34-1.9-2.86 2.58 3.3 3.07Zm0 4.2-3.3 3.07 2.86 2.58 3.34-1.9c.83-.47.83-1.63 0-2.1l-2.9-1.65Z"/></svg>
+              <span><small>Coming soon on</small><strong>Google Play</strong></span>
+            </span>
+            <div class="qr-box">
+              <img src="assets/img-97d1e416057e.jpg" alt="Dahira Touba Cincinnati medallion logo">
+              <p><strong>QR code coming at launch</strong><br>Scan here to download once the app is live.</p>
+            </div>
+          </div>
+          <p style="margin-top:18px"><button type="button" class="btn green" id="appNotifyBtn">Tell me when the app launches</button></p>
+          <p class="note" style="margin-bottom:0">Free to download. Until launch, this website has our Jummah time, directions and events.<br>App legal pages: <a href="#privacy" style="font-weight:800;color:var(--green-deep)">Privacy Policy</a> · <a href="#terms" style="font-weight:800;color:var(--green-deep)">Terms &amp; Conditions</a> (English &amp; Français)</p>
+        </div>
+        <div class="phone" aria-hidden="true">
+          <div class="phone-screen">
+            <img src="assets/img-1074c5d5a0b9.jpg" alt="">
+            <div class="ph-body">
+              <strong>Dahira Touba Cincinnati</strong>
+              <span>Jummah Friday<br>12:30 PM – 3:00 PM<br>Norwood, Ohio</span>
+            </div>
+            <div class="ph-pill">Prayer · Quran · Khassida</div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
 
-  <section id="jummah" aria-label="Jummah Friday prayer in Cincinnati">
+
+  <section id="jummah" data-tab="jummah" aria-label="Jummah Friday prayer in Cincinnati">
     <div class="wrap">
       <div class="jummah-grid">
         <div class="white-text">
@@ -391,7 +486,7 @@ footer nav a{color:var(--green-dark)}
           </div>
         </div>
         <div>
-          <img class="jummah-photo" src="assets/img-2b6f1f0da11d.jpg" alt="Inside the prayer hall at Keur Serigne Touba Cincinnati masjid in Norwood, Ohio, ready for Friday Jummah prayer" loading="lazy" decoding="async">
+          <img class="jummah-photo" src="assets/img-59e30cacd389.jpg" alt="Inside the prayer hall at Keur Serigne Touba Cincinnati masjid in Norwood, Ohio, ready for Friday Jummah prayer" loading="lazy" decoding="async">
           <div class="card" style="margin-top:18px">
             <span class="tag">Every Friday</span>
             <p class="big-time">Jummah: 12:30 PM – 3:00 PM</p>
@@ -440,7 +535,7 @@ footer nav a{color:var(--green-dark)}
     </div>
   </section>
 
-  <section class="intro" aria-label="Welcome">
+  <section class="intro tab-active" id="welcome" data-tab="home" aria-label="Welcome">
     <div class="wrap intro-grid">
       <div class="white-text">
         <h2>Welcome to Keur Serigne Touba Cincinnati</h2>
@@ -448,29 +543,12 @@ footer nav a{color:var(--green-dark)}
         <p>We support our members in the practice of the Islamic faith, in learning and culture, and in times of need, including funeral rites and community support.</p>
         <a class="btn" href="#about">Learn More</a>
       </div>
-      <img src="assets/img-c53a426a602e.jpg" alt="Our community gathered inside the hall at Keur Serigne Touba Cincinnati" loading="lazy" decoding="async">
+      <img src="assets/img-cb23108b3e4d.jpg" alt="Our community gathered inside the hall at Keur Serigne Touba Cincinnati" loading="lazy" decoding="async">
     </div>
   </section>
 
 
-  <section id="visit" aria-label="Video visit">
-    <div class="wrap">
-      <div class="white-text" style="max-width:760px">
-        <h2>Visit Keur Serigne Touba Cincinnati</h2>
-        <p class="lead">Take a guided visit of our home in Cincinnati, filmed by SENEGO TV.</p>
-      </div>
-      <div class="video-box" id="videoBox" style="margin-top:22px">
-        <img src="assets/img-620acf202600.jpg" alt="Keur Serigne Touba Cincinnati building in the daytime" loading="lazy" decoding="async">
-        <button type="button" class="play-btn" id="playBtn" aria-label="Play the guided visit video of Keur Serigne Touba Cincinnati">
-          <span class="disc" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3.8v16.4L20 12z"/></svg></span>
-          <span class="play-label">Watch the guided visit</span>
-        </button>
-      </div>
-      <p style="margin-top:14px"><a class="btn" href="https://www.youtube.com/watch?v=6F1p8Teknrs" target="_blank" rel="noopener">Watch on YouTube</a></p>
-    </div>
-  </section>
-
-  <section id="about">
+  <section id="about" data-tab="about">
     <div class="wrap">
       <div class="white-text" style="max-width:760px">
         <h2>About Us</h2>
@@ -495,19 +573,37 @@ footer nav a{color:var(--green-dark)}
       </div>
       <div class="grid c2" style="margin-top:18px">
         <figure class="card">
-          <img src="assets/img-bb11ba2ba952.jpg" alt="Historic photograph of Serigne Touba, Cheikh Ahmadou Bamba" loading="lazy" decoding="async" style="object-position:top">
+          <img src="assets/img-485d523bc3fb.jpg" alt="Historic photograph of Serigne Touba, Cheikh Ahmadou Bamba" loading="lazy" decoding="async" style="object-position:top">
           <figcaption>Serigne Touba<span>Cheikh Ahmadou Bamba, whose teachings guide our community.</span></figcaption>
         </figure>
         <figure class="card">
-          <img src="assets/img-8b7cce9a33ea.jpg" alt="The Great Mosque of Touba in Senegal at dusk" loading="lazy" decoding="async">
+          <img src="assets/img-5279c6a3468e.jpg" alt="The Great Mosque of Touba in Senegal at dusk" loading="lazy" decoding="async">
           <figcaption>The Great Mosque of Touba<span>Our spiritual home in Touba, Senegal.</span></figcaption>
         </figure>
       </div>
     </div>
   </section>
 
+  <section id="visit" data-tab="about" aria-label="Video visit">
+    <div class="wrap">
+      <div class="white-text" style="max-width:760px">
+        <h2>Visit Keur Serigne Touba Cincinnati</h2>
+        <p class="lead">Take a guided visit of our home in Cincinnati, filmed by SENEGO TV.</p>
+      </div>
+      <div class="video-box" id="videoBox" style="margin-top:22px">
+        <img src="assets/img-fc2d15eef426.jpg" alt="Keur Serigne Touba Cincinnati building in the daytime" loading="lazy" decoding="async">
+        <button type="button" class="play-btn" id="playBtn" aria-label="Play the guided visit video of Keur Serigne Touba Cincinnati">
+          <span class="disc" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3.8v16.4L20 12z"/></svg></span>
+          <span class="play-label">Watch the guided visit</span>
+        </button>
+      </div>
+      <p style="margin-top:14px"><a class="btn" href="https://www.youtube.com/watch?v=6F1p8Teknrs" target="_blank" rel="noopener">Watch on YouTube</a></p>
+    </div>
+  </section>
 
-  <section id="sheikh-family">
+
+
+  <section id="sheikh-family" data-tab="sheikh-family">
     <div class="wrap">
       <div class="white-text" style="max-width:820px">
         <h2>The Sheikh Family</h2>
@@ -516,61 +612,61 @@ footer nav a{color:var(--green-dark)}
       </div>
       <div class="sheikh-track" id="sheikhTrack" style="margin-top:22px" aria-label="The Sheikh Family stories">
         <article class="sheikh-card">
-          <button type="button" class="gallery-btn" data-full="assets/img-f741100c661f.jpg" data-caption="Sheikh Ahmadou Bamba Mbacke" aria-label="View larger photo: Sheikh Ahmadou Bamba Mbacke"><img src="assets/img-f741100c661f.jpg" alt="Sheikh Ahmadou Bamba Mbacke" loading="lazy" decoding="async"></button>
+          <button type="button" class="gallery-btn" data-full="assets/img-4d7423a51845.jpg" data-caption="Sheikh Ahmadou Bamba Mbacke" aria-label="View larger photo: Sheikh Ahmadou Bamba Mbacke"><img src="assets/img-4d7423a51845.jpg" alt="Sheikh Ahmadou Bamba Mbacke" loading="lazy" decoding="async"></button>
           <span class="tag gold" style="margin-top:14px">The Sheikh Family</span>
           <h3>Sheikh Ahmadou Bamba Mbacke</h3>
           <p>Khadimou Rassoul, the privileged servant of the Prophet Muhammad.</p>
         </article>
         <article class="sheikh-card">
-          <button type="button" class="gallery-btn" data-full="assets/img-45a5c9d0b9d6.webp" data-caption="Sheikh Mouhamadou Moustapha Mbacke" aria-label="View larger photo: Sheikh Mouhamadou Moustapha Mbacke"><img src="assets/img-45a5c9d0b9d6.webp" alt="Sheikh Mouhamadou Moustapha Mbacke" loading="lazy" decoding="async"></button>
+          <button type="button" class="gallery-btn" data-full="assets/img-23cee3c30285.webp" data-caption="Sheikh Mouhamadou Moustapha Mbacke" aria-label="View larger photo: Sheikh Mouhamadou Moustapha Mbacke"><img src="assets/img-23cee3c30285.webp" alt="Sheikh Mouhamadou Moustapha Mbacke" loading="lazy" decoding="async"></button>
           <span class="tag gold" style="margin-top:14px">First Caliph · 1927–1945</span>
           <h3>Sheikh Mouhamadou Moustapha Mbacke</h3>
           <p>He was the first Caliph of the Mouridiya brotherhood between 1927 and 1945.</p>
         </article>
         <article class="sheikh-card">
-          <button type="button" class="gallery-btn" data-full="assets/img-e3e6f80f769e.webp" data-caption="Sheikh Mouhamadou Fadal Mbacke" aria-label="View larger photo: Sheikh Mouhamadou Fadal Mbacke"><img src="assets/img-e3e6f80f769e.webp" alt="Sheikh Mouhamadou Fadal Mbacke" loading="lazy" decoding="async"></button>
+          <button type="button" class="gallery-btn" data-full="assets/img-c4c6181ca8f3.webp" data-caption="Sheikh Mouhamadou Fadal Mbacke" aria-label="View larger photo: Sheikh Mouhamadou Fadal Mbacke"><img src="assets/img-c4c6181ca8f3.webp" alt="Sheikh Mouhamadou Fadal Mbacke" loading="lazy" decoding="async"></button>
           <span class="tag gold" style="margin-top:14px">Second Caliph · 1945–1968</span>
           <h3>Sheikh Mouhamadou Fadal Mbacke</h3>
           <p>He was the second Caliph of the Mouridiya brotherhood between 1945 and 1968.</p>
         </article>
         <article class="sheikh-card">
-          <button type="button" class="gallery-btn" data-full="assets/img-a40781153698.jpg" data-caption="Sheikh Abdoul Ahad Mbacke" aria-label="View larger photo: Sheikh Abdoul Ahad Mbacke"><img src="assets/img-a40781153698.jpg" alt="Sheikh Abdoul Ahad Mbacke" loading="lazy" decoding="async"></button>
+          <button type="button" class="gallery-btn" data-full="assets/img-c818c8bbea61.jpg" data-caption="Sheikh Abdoul Ahad Mbacke" aria-label="View larger photo: Sheikh Abdoul Ahad Mbacke"><img src="assets/img-c818c8bbea61.jpg" alt="Sheikh Abdoul Ahad Mbacke" loading="lazy" decoding="async"></button>
           <span class="tag gold" style="margin-top:14px">Third Caliph · 1968–1989</span>
           <h3>Sheikh Abdoul Ahad Mbacke</h3>
           <p>He was the third Caliph of the Mouridiya brotherhood between 1968 and 1989.</p>
         </article>
         <article class="sheikh-card">
-          <button type="button" class="gallery-btn" data-full="assets/img-b390035f9854.jpg" data-caption="Sheikh Abdou Khadr Mbacke" aria-label="View larger photo: Sheikh Abdou Khadr Mbacke"><img src="assets/img-b390035f9854.jpg" alt="Sheikh Abdou Khadr Mbacke" loading="lazy" decoding="async"></button>
+          <button type="button" class="gallery-btn" data-full="assets/img-b6c62303c4d5.jpg" data-caption="Sheikh Abdou Khadr Mbacke" aria-label="View larger photo: Sheikh Abdou Khadr Mbacke"><img src="assets/img-b6c62303c4d5.jpg" alt="Sheikh Abdou Khadr Mbacke" loading="lazy" decoding="async"></button>
           <span class="tag gold" style="margin-top:14px">Fourth Caliph · 1989–1990</span>
           <h3>Sheikh Abdou Khadr Mbacke</h3>
           <p>He was the fourth Caliph of the Mouridiya brotherhood between 1989 and 1990.</p>
         </article>
         <article class="sheikh-card">
-          <button type="button" class="gallery-btn" data-full="assets/img-875c6a01d396.jpg" data-caption="Sheikh Salih Mbacke" aria-label="View larger photo: Sheikh Salih Mbacke"><img src="assets/img-875c6a01d396.jpg" alt="Sheikh Salih Mbacke" loading="lazy" decoding="async"></button>
+          <button type="button" class="gallery-btn" data-full="assets/img-17625c280e93.jpg" data-caption="Sheikh Salih Mbacke" aria-label="View larger photo: Sheikh Salih Mbacke"><img src="assets/img-17625c280e93.jpg" alt="Sheikh Salih Mbacke" loading="lazy" decoding="async"></button>
           <span class="tag gold" style="margin-top:14px">Fifth Caliph · 1990–2007</span>
           <h3>Sheikh Salih Mbacke</h3>
           <p>He was the fifth Caliph of the Mouridiya brotherhood between 1990 and 2007.</p>
         </article>
         <article class="sheikh-card">
-          <button type="button" class="gallery-btn" data-full="assets/img-f84f5e5554a2.jpg" data-caption="Sheikh Mouhamadou Lamine Bara Mbacke" aria-label="View larger photo: Sheikh Mouhamadou Lamine Bara Mbacke"><img src="assets/img-f84f5e5554a2.jpg" alt="Sheikh Mouhamadou Lamine Bara Mbacke" loading="lazy" decoding="async"></button>
+          <button type="button" class="gallery-btn" data-full="assets/img-97db2e7d92a9.jpg" data-caption="Sheikh Mouhamadou Lamine Bara Mbacke" aria-label="View larger photo: Sheikh Mouhamadou Lamine Bara Mbacke"><img src="assets/img-97db2e7d92a9.jpg" alt="Sheikh Mouhamadou Lamine Bara Mbacke" loading="lazy" decoding="async"></button>
           <span class="tag gold" style="margin-top:14px">Khalife · 2007–2010</span>
           <h3>Sheikh Mouhamadou Lamine Bara Mbacke</h3>
           <p>The first grandson Khalife of Serigne Touba between 2007 and 2010.</p>
         </article>
         <article class="sheikh-card">
-          <button type="button" class="gallery-btn" data-full="assets/img-f24dd0658e8c.jpg" data-caption="Sheikh Sidy Moctar Mbacke" aria-label="View larger photo: Sheikh Sidy Moctar Mbacke"><img src="assets/img-f24dd0658e8c.jpg" alt="Sheikh Sidy Moctar Mbacke" loading="lazy" decoding="async"></button>
+          <button type="button" class="gallery-btn" data-full="assets/img-c5a18b20cc64.jpg" data-caption="Sheikh Sidy Moctar Mbacke" aria-label="View larger photo: Sheikh Sidy Moctar Mbacke"><img src="assets/img-c5a18b20cc64.jpg" alt="Sheikh Sidy Moctar Mbacke" loading="lazy" decoding="async"></button>
           <span class="tag gold" style="margin-top:14px">Seventh Caliph · 2010–2018</span>
           <h3>Sheikh Sidy Moctar Mbacke</h3>
           <p>He was the seventh Caliph of the Mouridiya brotherhood between 2010 and 2018.</p>
         </article>
         <article class="sheikh-card">
-          <button type="button" class="gallery-btn" data-full="assets/img-17470911eda0.jpg" data-caption="Sheikh Mouhamadou Mountakha Mbacke" aria-label="View larger photo: Sheikh Mouhamadou Mountakha Mbacke"><img src="assets/img-17470911eda0.jpg" alt="Sheikh Mouhamadou Mountakha Mbacke" loading="lazy" decoding="async"></button>
+          <button type="button" class="gallery-btn" data-full="assets/img-7bdba04159fb.jpg" data-caption="Sheikh Mouhamadou Mountakha Mbacke" aria-label="View larger photo: Sheikh Mouhamadou Mountakha Mbacke"><img src="assets/img-7bdba04159fb.jpg" alt="Sheikh Mouhamadou Mountakha Mbacke" loading="lazy" decoding="async"></button>
           <span class="tag gold" style="margin-top:14px">Current Caliph</span>
           <h3>Sheikh Mouhamadou Mountakha Mbacke</h3>
           <p>He is the current Caliph of the Mouridiya brotherhood. May God grant him a long life and good health.</p>
         </article>
         <article class="sheikh-card">
-          <button type="button" class="gallery-btn" data-full="assets/img-e908ef3821a8.jpg" data-caption="Mame Cheikh Ibrahima Fall" aria-label="View larger photo: Mame Cheikh Ibrahima Fall"><img src="assets/img-e908ef3821a8.jpg" alt="Mame Cheikh Ibrahima Fall" loading="lazy" decoding="async"></button>
+          <button type="button" class="gallery-btn" data-full="assets/img-e32d7aaf740b.jpg" data-caption="Mame Cheikh Ibrahima Fall" aria-label="View larger photo: Mame Cheikh Ibrahima Fall"><img src="assets/img-e32d7aaf740b.jpg" alt="Mame Cheikh Ibrahima Fall" loading="lazy" decoding="async"></button>
           <span class="tag gold" style="margin-top:14px">The Sheikh Disciples</span>
           <h3>Mame Cheikh Ibrahima Fall</h3>
           <p>He embodies the Baye Fall philosophy, and the Great Mosque's tallest minaret bears his name: “Lamp Fall.”</p>
@@ -585,7 +681,7 @@ footer nav a{color:var(--green-dark)}
     </div>
   </section>
 
-  <section id="events">
+  <section id="events" data-tab="events">
     <div class="wrap">
       <div class="white-text">
         <h2>Events</h2>
@@ -593,7 +689,7 @@ footer nav a{color:var(--green-dark)}
       </div>
       <div class="grid c3" style="margin-top:22px">
         <article class="card">
-          <img class="card-photo" src="assets/img-2eceb8a0647f.jpg" alt="Our hall decorated in green and white for 18 Safar, the Grand Magal" loading="lazy" decoding="async">
+          <img class="card-photo" src="assets/img-8eb3acb94911.jpg" alt="Our hall decorated in green and white for 18 Safar, the Grand Magal" loading="lazy" decoding="async">
           <span class="tag gold">18 Safar · Expected date, confirmed by moon sighting</span>
           <h3>Grand Magal Touba</h3>
           <p class="event-date">Friday, July 23, 2027</p>
@@ -601,7 +697,7 @@ footer nav a{color:var(--green-dark)}
           <p class="meta">2039 Weyer Ave, Norwood, OH 45212</p>
         </article>
         <article class="card">
-          <img class="card-photo" src="assets/img-82a3df479200.jpg" alt="Our community gathered on the steps of Keur Serigne Touba Cincinnati" loading="lazy" decoding="async">
+          <img class="card-photo" src="assets/img-1d5eb59c9394.jpg" alt="Our community gathered on the steps of Keur Serigne Touba Cincinnati" loading="lazy" decoding="async">
           <span class="tag gold">Korité · Expected date, confirmed by moon sighting</span>
           <h3>Eid al-Fitr (Korité)</h3>
           <p class="event-date">Tuesday, March 9, 2027</p>
@@ -609,7 +705,7 @@ footer nav a{color:var(--green-dark)}
           <p class="meta">2039 Weyer Ave, Norwood, OH 45212</p>
         </article>
         <article class="card">
-          <img class="card-photo" src="assets/img-c53a426a602e.jpg" alt="Our community gathered inside the hall at Keur Serigne Touba Cincinnati" loading="lazy" decoding="async">
+          <img class="card-photo" src="assets/img-cb23108b3e4d.jpg" alt="Our community gathered inside the hall at Keur Serigne Touba Cincinnati" loading="lazy" decoding="async">
           <span class="tag gold">Tabaski · Expected date, confirmed by moon sighting</span>
           <h3>Eid al-Adha (Tabaski)</h3>
           <p class="event-date">Sunday, May 16, 2027</p>
@@ -617,7 +713,7 @@ footer nav a{color:var(--green-dark)}
           <p class="meta">2039 Weyer Ave, Norwood, OH 45212</p>
         </article>
         <article class="card">
-          <img class="card-photo" src="assets/img-2b6f1f0da11d.jpg" alt="Inside our prayer hall, ready for Friday prayers" loading="lazy" decoding="async">
+          <img class="card-photo" src="assets/img-59e30cacd389.jpg" alt="Inside our prayer hall, ready for Friday prayers" loading="lazy" decoding="async">
           <span class="tag">Every Friday</span>
           <h3>Friday Prayers (Jummah)</h3>
           <p class="event-date">Every Friday, 12:30 PM to 3:00 PM</p>
@@ -625,7 +721,7 @@ footer nav a{color:var(--green-dark)}
           <p class="meta">2039 Weyer Ave, Norwood, OH 45212</p>
         </article>
         <article class="card">
-          <img class="card-photo poster" src="assets/img-61262b0b9ef7.jpg" alt="Khassida Day poster, Kourel Cincinnati Ohio USA" loading="lazy" decoding="async">
+          <img class="card-photo poster" src="assets/img-b6fcb1e0ebfa.jpg" alt="Khassida Day poster, Kourel Cincinnati Ohio USA" loading="lazy" decoding="async">
           <span class="tag gold">To be announced</span>
           <h3>Khassida Day</h3>
           <p>A day of devotional recitation and gathering for the whole community, with Kourel Cincinnati Ohio USA.</p>
@@ -633,7 +729,7 @@ footer nav a{color:var(--green-dark)}
           <p class="meta">2039 Weyer Ave, Norwood, OH 45212</p>
         </article>
         <article class="card">
-          <img class="card-photo" src="assets/img-c82d442af1b9.jpg" alt="Young members and elders together in our entrance hall" loading="lazy" decoding="async">
+          <img class="card-photo" src="assets/img-ce1939d95926.jpg" alt="Young members and elders together in our entrance hall" loading="lazy" decoding="async">
           <span class="tag gold">Expected date, confirmed by moon sighting</span>
           <h3>Ramadan</h3>
           <p class="event-date">Begins expected Monday, February 8, 2027</p>
@@ -645,7 +741,7 @@ footer nav a{color:var(--green-dark)}
     </div>
   </section>
 
-  <section id="community-events" aria-label="Community events posted by members">
+  <section id="community-events" data-tab="community-events" aria-label="Community events posted by members">
     <div class="wrap">
       <div class="ce-head">
         <div class="white-text" style="max-width:760px">
@@ -684,7 +780,7 @@ footer nav a{color:var(--green-dark)}
       <div class="grid c3" id="ceGrid" style="margin-top:18px" hidden></div>
 
       <div class="card ce-empty" id="ceEmpty" style="margin-top:18px">
-        <img src="assets/img-e8a64dfbeb5e.jpg" alt="" loading="lazy" decoding="async">
+        <img src="assets/img-97d1e416057e.jpg" alt="" loading="lazy" decoding="async">
         <h3 id="ceEmptyTitle">No community events posted yet</h3>
         <p id="ceEmptyText">Be the first to share a gathering, class, fundraiser or celebration with the community. Post your event in the Dahira app — after a quick review by the Dahira, it will show up here on the website and in the app for everyone to see.</p>
         <p style="margin-top:18px"><a class="btn green" href="#app" data-ce-en="Post your event in the app" data-ce-fr="Publier votre événement dans l’application">Post your event in the app</a></p>
@@ -710,7 +806,7 @@ footer nav a{color:var(--green-dark)}
     </div>
   </section>
 
-  <section id="programs">
+  <section id="programs" data-tab="programs">
     <div class="wrap">
       <div class="white-text">
         <h2>Explore Our Services</h2>
@@ -718,32 +814,32 @@ footer nav a{color:var(--green-dark)}
       </div>
       <div class="grid c3" style="margin-top:22px">
         <article class="card">
-          <img class="card-photo" src="assets/img-e15fd30e14cb.jpg" alt="The entrance hall of Keur Serigne Touba Cincinnati" loading="lazy" decoding="async">
+          <img class="card-photo" src="assets/img-018abb9bc320.jpg" alt="The entrance hall of Keur Serigne Touba Cincinnati" loading="lazy" decoding="async">
           <h3>Masjid Services</h3>
           <p>Daily prayers, fasting in Ramadan, and teaching the pillars of Islam for members of all ages.</p>
         </article>
         <article class="card">
-          <img class="card-photo" src="assets/img-949976d17125.jpg" alt="Members reciting together from their books" loading="lazy" decoding="async">
+          <img class="card-photo" src="assets/img-049c77c69f74.jpg" alt="Members reciting together from their books" loading="lazy" decoding="async">
           <h3>Quran Learning</h3>
           <p>The Arabic alphabet, Quran memorization and Tajweed, taught with patience for children and adults.</p>
         </article>
         <article class="card">
-          <img class="card-photo poster" src="assets/img-61262b0b9ef7.jpg" alt="Khassida Day poster, Kourel Cincinnati Ohio USA" loading="lazy" decoding="async">
+          <img class="card-photo poster" src="assets/img-b6fcb1e0ebfa.jpg" alt="Khassida Day poster, Kourel Cincinnati Ohio USA" loading="lazy" decoding="async">
           <h3>Kurel &amp; Khassidas</h3>
           <p>Devotional group recitations that keep our spiritual tradition alive in Cincinnati.</p>
         </article>
         <article class="card">
-          <img class="card-photo" src="assets/img-c82d442af1b9.jpg" alt="Young members and elders together in our entrance hall" loading="lazy" decoding="async">
+          <img class="card-photo" src="assets/img-ce1939d95926.jpg" alt="Young members and elders together in our entrance hall" loading="lazy" decoding="async">
           <h3>Youth Education</h3>
           <p>Learning, mentorship and activities that help our young people grow in faith and character.</p>
         </article>
         <article class="card">
-          <img class="card-photo" src="assets/img-2e652078f566.jpg" alt="Members gathered on the front steps after prayers" loading="lazy" decoding="async">
+          <img class="card-photo" src="assets/img-16332efeaba0.jpg" alt="Members gathered on the front steps after prayers" loading="lazy" decoding="async">
           <h3>Unity</h3>
           <p>Al Jummah prayers and community gatherings that bring our families together as one.</p>
         </article>
         <article class="card">
-          <img class="card-photo" src="assets/img-164073eca8ab.jpg" alt="Our community room, ready for members and families" loading="lazy" decoding="async">
+          <img class="card-photo" src="assets/img-8a15dbd2d909.jpg" alt="Our community room, ready for members and families" loading="lazy" decoding="async">
           <h3>Social Support</h3>
           <p><strong>Ndimbal Ak Yeurmande</strong> helps members with funeral and travel arrangement costs in times of loss, under the program criteria.</p>
         </article>
@@ -752,7 +848,7 @@ footer nav a{color:var(--green-dark)}
   </section>
 
 
-  <section id="quran-khassida">
+  <section id="quran-khassida" data-tab="quran-khassida">
     <div class="wrap">
       <div class="white-text" style="max-width:820px">
         <h2>Quran and Khassida</h2>
@@ -760,7 +856,7 @@ footer nav a{color:var(--green-dark)}
       </div>
       <div class="grid c2" style="margin-top:22px">
         <article class="card learn-card">
-          <img class="card-photo" src="assets/img-c53a426a602e.jpg" alt="Our community gathered inside the hall for prayer and learning" loading="lazy" decoding="async">
+          <img class="card-photo" src="assets/img-cb23108b3e4d.jpg" alt="Our community gathered inside the hall for prayer and learning" loading="lazy" decoding="async">
           <span class="tag">Quran Learning</span>
           <h3>Learn the Quran, step by step</h3>
           <p>Whether you are opening the Quran for the first time or continuing memorization, you can learn at your own pace with teachers from the community.</p>
@@ -775,7 +871,7 @@ footer nav a{color:var(--green-dark)}
           <p><a class="btn green" href="#join">Register to learn</a></p>
         </article>
         <article class="card learn-card">
-          <img class="card-photo" src="assets/img-949976d17125.jpg" alt="Members of the Kurel reciting the Khassidas together from their books" loading="lazy" decoding="async">
+          <img class="card-photo" src="assets/img-049c77c69f74.jpg" alt="Members of the Kurel reciting the Khassidas together from their books" loading="lazy" decoding="async">
           <span class="tag gold">Kurel and Khassidas</span>
           <h3>The poems of Cheikh Ahmadou Bamba</h3>
           <p>The Khassidas are the poems of Cheikh Ahmadou Bamba, written in praise of the Prophet Muhammad (peace be upon him). Our Kurel group recites them together, keeping this devotional tradition alive in Cincinnati.</p>
@@ -785,7 +881,7 @@ footer nav a{color:var(--green-dark)}
             <li><strong>Khassida Day</strong> brings the whole community together for recitation</li>
             <li>Everyone is welcome to come, listen and learn</li>
           </ul>
-          <img class="card-photo poster" src="assets/img-61262b0b9ef7.jpg" alt="Khassida Day poster, Kourel Cincinnati Ohio USA" loading="lazy" decoding="async">
+          <img class="card-photo poster" src="assets/img-b6fcb1e0ebfa.jpg" alt="Khassida Day poster, Kourel Cincinnati Ohio USA" loading="lazy" decoding="async">
           <p style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn green" href="#events">Khassida Day in Events</a> <a class="btn green" href="#join">Join the Kurel</a></p>
         </article>
       </div>
@@ -793,7 +889,7 @@ footer nav a{color:var(--green-dark)}
   </section>
 
 
-  <section id="instagram" aria-label="Follow Kourel Touba Cincinnati Ohio on Instagram, YouTube and Facebook">
+  <section id="instagram" data-tab="home" class="tab-active" aria-label="Follow Kourel Touba Cincinnati Ohio on Instagram, YouTube and Facebook">
     <div class="wrap">
       <div class="card ig-card">
         <div class="ig-badge" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.15" fill="currentColor" stroke="none"/></svg></div>
@@ -808,53 +904,7 @@ footer nav a{color:var(--green-dark)}
     </div>
   </section>
 
-  <section id="app" aria-label="Download the Dahira Touba Cincinnati app">
-    <div class="wrap">
-      <div class="card app-card">
-        <div>
-          <span class="tag gold">Coming soon to iPhone &amp; Android</span>
-          <h2>Download the Dahira Touba Cincinnati App</h2>
-          <p class="lead" style="color:var(--muted)">Prayer, Quran, Khassida and community — in your pocket. The app is being prepared for the App Store and Google Play, and the download buttons below will go live as soon as it launches.</p>
-          <ul class="app-features">
-            <li><strong>Prayer &amp; Jummah reminders</strong> so you never miss Friday prayer</li>
-            <li><strong>Quran</strong> to read and listen to, with reciters you choose</li>
-            <li><strong>Khassida</strong> of Cheikh Ahmadou Bamba to read and listen to</li>
-            <li><strong>Donation</strong> to community causes, including Touba Ci Kanam</li>
-            <li><strong>Community &amp; events</strong> — Magal, Eid, Khassida Day, and post your own event for the website and app</li>
-            <li><strong>English &amp; French</strong> — en anglais et en français</li>
-          </ul>
-          <div class="store-row">
-            <span class="store-btn" role="img" aria-label="Coming soon on the App Store">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.54c-.03-2.89 2.36-4.27 2.47-4.34-1.35-1.97-3.44-2.24-4.18-2.27-1.78-.18-3.47 1.05-4.37 1.05-.9 0-2.29-1.02-3.77-1-1.94.03-3.72 1.13-4.72 2.86-2.01 3.49-.51 8.66 1.45 11.5.96 1.39 2.1 2.94 3.6 2.88 1.45-.06 2-.93 3.74-.93s2.24.93 3.77.9c1.56-.02 2.55-1.41 3.5-2.8 1.1-1.61 1.56-3.17 1.58-3.25-.03-.02-3.04-1.17-3.07-4.6ZM14.16 4.06c.8-.97 1.34-2.31 1.19-3.65-1.15.05-2.55.77-3.38 1.74-.74.86-1.39 2.23-1.22 3.55 1.29.1 2.6-.65 3.41-1.64Z"/></svg>
-              <span><small>Coming soon on the</small><strong>App Store</strong></span>
-            </span>
-            <span class="store-btn" role="img" aria-label="Coming soon on Google Play">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 2.8v18.4c0 .5.55.8.98.54l10.2-9.2c.22-.2.22-.55 0-.75L5.48 2.26A.62.62 0 0 0 4.5 2.8Zm12.9 7.1 2.9-1.65c.83-.47.83-1.63 0-2.1l-3.34-1.9-2.86 2.58 3.3 3.07Zm0 4.2-3.3 3.07 2.86 2.58 3.34-1.9c.83-.47.83-1.63 0-2.1l-2.9-1.65Z"/></svg>
-              <span><small>Coming soon on</small><strong>Google Play</strong></span>
-            </span>
-            <div class="qr-box">
-              <img src="assets/img-e8a64dfbeb5e.jpg" alt="Dahira Touba Cincinnati medallion logo">
-              <p><strong>QR code coming at launch</strong><br>Scan here to download once the app is live.</p>
-            </div>
-          </div>
-          <p style="margin-top:18px"><button type="button" class="btn green" id="appNotifyBtn">Tell me when the app launches</button></p>
-          <p class="note" style="margin-bottom:0">Free to download. Until launch, this website has our Jummah time, directions and events.<br>App legal pages: <a href="https://dahiratoubacincinnati.com/privacy" style="font-weight:800;color:var(--green-deep)">Privacy Policy</a> · <a href="https://dahiratoubacincinnati.com/terms" style="font-weight:800;color:var(--green-deep)">Terms &amp; Conditions</a> (English &amp; Français)</p>
-        </div>
-        <div class="phone" aria-hidden="true">
-          <div class="phone-screen">
-            <img src="assets/img-47b1b5da1a37.jpg" alt="">
-            <div class="ph-body">
-              <strong>Dahira Touba Cincinnati</strong>
-              <span>Jummah Friday<br>12:30 PM – 3:00 PM<br>Norwood, Ohio</span>
-            </div>
-            <div class="ph-pill">Prayer · Quran · Khassida</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="gallery">
+  <section id="gallery" data-tab="gallery">
     <div class="wrap">
       <div class="white-text" style="max-width:760px">
         <h2>Our Home, Our Community</h2>
@@ -862,56 +912,56 @@ footer nav a{color:var(--green-dark)}
       </div>
       <div class="grid c3" style="margin-top:22px" id="galleryGrid">
         <figure class="card">
-          <button type="button" class="gallery-btn" data-full="assets/img-620acf202600.jpg" data-caption="Keur Serigne Touba Cincinnati" aria-label="View larger photo: Keur Serigne Touba Cincinnati">
-            <img src="assets/img-620acf202600.jpg" alt="Keur Serigne Touba Cincinnati. Our home in Cincinnati, in the daytime." loading="lazy" decoding="async">
+          <button type="button" class="gallery-btn" data-full="assets/img-fc2d15eef426.jpg" data-caption="Keur Serigne Touba Cincinnati" aria-label="View larger photo: Keur Serigne Touba Cincinnati">
+            <img src="assets/img-fc2d15eef426.jpg" alt="Keur Serigne Touba Cincinnati. Our home in Cincinnati, in the daytime." loading="lazy" decoding="async">
           </button>
           <figcaption>Keur Serigne Touba Cincinnati<span>Our home in Cincinnati, in the daytime.</span></figcaption>
         </figure>
         <figure class="card">
-          <button type="button" class="gallery-btn" data-full="assets/img-baf98dafb056.jpg" data-caption="Gathered on the steps" aria-label="View larger photo: Gathered on the steps">
-            <img src="assets/img-baf98dafb056.jpg" alt="Gathered on the steps. Elders and members outside the front doors." loading="lazy" decoding="async">
+          <button type="button" class="gallery-btn" data-full="assets/img-6a84431c87b8.jpg" data-caption="Gathered on the steps" aria-label="View larger photo: Gathered on the steps">
+            <img src="assets/img-6a84431c87b8.jpg" alt="Gathered on the steps. Elders and members outside the front doors." loading="lazy" decoding="async">
           </button>
           <figcaption>Gathered on the steps<span>Elders and members outside the front doors.</span></figcaption>
         </figure>
         <figure class="card">
-          <button type="button" class="gallery-btn" data-full="assets/img-c53a426a602e.jpg" data-caption="Inside the hall" aria-label="View larger photo: Inside the hall">
-            <img src="assets/img-c53a426a602e.jpg" alt="Inside the hall. The community gathered for prayer and recitation." loading="lazy" decoding="async">
+          <button type="button" class="gallery-btn" data-full="assets/img-cb23108b3e4d.jpg" data-caption="Inside the hall" aria-label="View larger photo: Inside the hall">
+            <img src="assets/img-cb23108b3e4d.jpg" alt="Inside the hall. The community gathered for prayer and recitation." loading="lazy" decoding="async">
           </button>
           <figcaption>Inside the hall<span>The community gathered for prayer and recitation.</span></figcaption>
         </figure>
         <figure class="card">
-          <button type="button" class="gallery-btn" data-full="assets/img-e15fd30e14cb.jpg" data-caption="The entrance hall" aria-label="View larger photo: The entrance hall">
-            <img src="assets/img-e15fd30e14cb.jpg" alt="The entrance hall. Where members meet before and after prayers." loading="lazy" decoding="async">
+          <button type="button" class="gallery-btn" data-full="assets/img-018abb9bc320.jpg" data-caption="The entrance hall" aria-label="View larger photo: The entrance hall">
+            <img src="assets/img-018abb9bc320.jpg" alt="The entrance hall. Where members meet before and after prayers." loading="lazy" decoding="async">
           </button>
           <figcaption>The entrance hall<span>Where members meet before and after prayers.</span></figcaption>
         </figure>
         <figure class="card">
-          <button type="button" class="gallery-btn" data-full="assets/img-19d922662914.jpg" data-caption="Meeting room" aria-label="View larger photo: Meeting room">
-            <img src="assets/img-19d922662914.jpg" alt="Meeting room. For classes, meetings and community planning." loading="lazy" decoding="async">
+          <button type="button" class="gallery-btn" data-full="assets/img-926305597a10.jpg" data-caption="Meeting room" aria-label="View larger photo: Meeting room">
+            <img src="assets/img-926305597a10.jpg" alt="Meeting room. For classes, meetings and community planning." loading="lazy" decoding="async">
           </button>
           <figcaption>Meeting room<span>For classes, meetings and community planning.</span></figcaption>
         </figure>
         <figure class="card">
-          <button type="button" class="gallery-btn" data-full="assets/img-164073eca8ab.jpg" data-caption="Community room" aria-label="View larger photo: Community room">
-            <img src="assets/img-164073eca8ab.jpg" alt="Community room. Set up for gatherings and family support." loading="lazy" decoding="async">
+          <button type="button" class="gallery-btn" data-full="assets/img-8a15dbd2d909.jpg" data-caption="Community room" aria-label="View larger photo: Community room">
+            <img src="assets/img-8a15dbd2d909.jpg" alt="Community room. Set up for gatherings and family support." loading="lazy" decoding="async">
           </button>
           <figcaption>Community room<span>Set up for gatherings and family support.</span></figcaption>
         </figure>
         <figure class="card">
-          <button type="button" class="gallery-btn" data-full="assets/img-5bfb0e319494.jpg" data-caption="Built in 1923" aria-label="View larger photo: Built in 1923">
-            <img src="assets/img-5bfb0e319494.jpg" alt="Built in 1923. Historic stonework at the corner of our building." loading="lazy" decoding="async">
+          <button type="button" class="gallery-btn" data-full="assets/img-391896ecb2cd.jpg" data-caption="Built in 1923" aria-label="View larger photo: Built in 1923">
+            <img src="assets/img-391896ecb2cd.jpg" alt="Built in 1923. Historic stonework at the corner of our building." loading="lazy" decoding="async">
           </button>
           <figcaption>Built in 1923<span>Historic stonework at the corner of our building.</span></figcaption>
         </figure>
         <figure class="card">
-          <button type="button" class="gallery-btn" data-full="assets/img-82a3df479200.jpg" data-caption="One family" aria-label="View larger photo: One family">
-            <img src="assets/img-82a3df479200.jpg" alt="One family. Men, women and children together on the steps." loading="lazy" decoding="async">
+          <button type="button" class="gallery-btn" data-full="assets/img-1d5eb59c9394.jpg" data-caption="One family" aria-label="View larger photo: One family">
+            <img src="assets/img-1d5eb59c9394.jpg" alt="One family. Men, women and children together on the steps." loading="lazy" decoding="async">
           </button>
           <figcaption>One family<span>Men, women and children together on the steps.</span></figcaption>
         </figure>
         <figure class="card">
-          <button type="button" class="gallery-btn" data-full="assets/img-425c08937630.jpg" data-caption="Parking beside the building" aria-label="View larger photo: Parking beside the building">
-            <img src="assets/img-425c08937630.jpg" alt="Parking beside the building. Room for the whole community to arrive." loading="lazy" decoding="async">
+          <button type="button" class="gallery-btn" data-full="assets/img-25cf9c306d61.jpg" data-caption="Parking beside the building" aria-label="View larger photo: Parking beside the building">
+            <img src="assets/img-25cf9c306d61.jpg" alt="Parking beside the building. Room for the whole community to arrive." loading="lazy" decoding="async">
           </button>
           <figcaption>Parking beside the building<span>Room for the whole community to arrive.</span></figcaption>
         </figure>
@@ -919,7 +969,7 @@ footer nav a{color:var(--green-dark)}
     </div>
   </section>
 
-  <section id="charity">
+  <section id="charity" data-tab="charity">
     <div class="wrap">
       <div class="card">
         <span class="tag gold">Charity</span>
@@ -948,7 +998,52 @@ footer nav a{color:var(--green-dark)}
     </div>
   </section>
 
-  <section id="join">
+  <section id="contact" data-tab="contact">
+    <div class="wrap">
+      <div class="white-text">
+        <h2>Get in Touch</h2>
+        <p class="lead">Reach us at Keur Serigne Touba Cincinnati. We are glad to hear from you.</p>
+      </div>
+      <div class="contact-grid" style="margin-top:22px">
+        <div class="card center">
+          <img class="card-photo" src="assets/img-25cf9c306d61.jpg" alt="The side of Keur Serigne Touba Cincinnati with parking beside it" loading="lazy" decoding="async">
+          <img class="location-logo" src="assets/img-1074c5d5a0b9.jpg" alt="Dahira Touba Cincinnati logo" loading="lazy" decoding="async">
+          <h3>Our Location</h3>
+          <p class="meta">Keur Serigne Touba Cincinnati<br>2039 Weyer Ave, Norwood, OH 45212</p>
+          <p><strong>Friday Prayer (Jummah):</strong> Every Friday, 12:30 PM to 3:00 PM</p>
+          <p>Our masjid is open to everyone — anyone can come and pray. Parking beside the building.</p>
+          <p><a class="btn green" href="https://www.google.com/maps/search/?api=1&query=2039+Weyer+Ave%2C+Norwood%2C+OH+45212" target="_blank" rel="noopener">Get Directions</a></p>
+          <p><strong>Follow the Kurel</strong><br><a class="foot-ig" href="https://www.instagram.com/koureltoubacincinnatiohio" target="_blank" rel="noopener">Instagram: @koureltoubacincinnatiohio</a><br><a class="foot-ig" href="https://youtube.com/@koureltoubacincinnati" target="_blank" rel="noopener">YouTube: @koureltoubacincinnati</a><br><a class="foot-ig" href="https://www.facebook.com/profile.php?id=100083119046932" target="_blank" rel="noopener">Facebook: Kourel Qassida ToubaCincinnati</a></p>
+          <div class="contact-social"><a class="btn ig" href="https://www.instagram.com/koureltoubacincinnatiohio" target="_blank" rel="noopener" aria-label="Follow @koureltoubacincinnatiohio on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.15" fill="currentColor" stroke="none"/></svg>Instagram</a><a class="btn ig" href="https://youtube.com/@koureltoubacincinnati" target="_blank" rel="noopener" aria-label="Watch @koureltoubacincinnati on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.2v5.6L15 12z" fill="currentColor" stroke="none"/></svg>YouTube</a><a class="btn ig" href="https://www.facebook.com/profile.php?id=100083119046932" target="_blank" rel="noopener" aria-label="Follow Kourel Qassida ToubaCincinnati on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z" fill="currentColor" stroke="none"/></svg>Facebook</a></div>
+          <p class="note">Phone and email contact details will be added here once confirmed by the organization.</p>
+        </div>
+        <div class="card">
+          <h3>Contact us</h3>
+          <form id="contactForm" style="margin-top:14px">
+            <div class="two">
+              <div class="field"><label for="firstName">First name</label><input id="firstName" name="firstName" autocomplete="given-name" required></div>
+              <div class="field"><label for="lastName">Last name</label><input id="lastName" name="lastName" autocomplete="family-name"></div>
+            </div>
+            <div class="two">
+              <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"></div>
+              <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+            </div>
+            <div class="field"><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
+            <div>
+              <button type="submit" class="btn green">Prepare message</button>
+            </div>
+            <div class="output" id="contactOutput" aria-live="polite"></div>
+            <div id="contactCopyWrap" hidden>
+              <button type="button" class="btn green" data-copy="contactOutput">Copy message</button>
+              <span class="note" data-copy-status></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" data-tab="contact">
     <div class="wrap">
       <div class="white-text">
         <h2>Join Us</h2>
@@ -985,51 +1080,7 @@ footer nav a{color:var(--green-dark)}
     </div>
   </section>
 
-  <section id="contact">
-    <div class="wrap">
-      <div class="white-text">
-        <h2>Get in Touch</h2>
-        <p class="lead">Reach us at Keur Serigne Touba Cincinnati. We are glad to hear from you.</p>
-      </div>
-      <div class="contact-grid" style="margin-top:22px">
-        <div class="card center">
-          <img class="card-photo" src="assets/img-425c08937630.jpg" alt="The side of Keur Serigne Touba Cincinnati with parking beside it" loading="lazy" decoding="async">
-          <img class="location-logo" src="assets/img-47b1b5da1a37.jpg" alt="Dahira Touba Cincinnati logo" loading="lazy" decoding="async">
-          <h3>Our Location</h3>
-          <p class="meta">Keur Serigne Touba Cincinnati<br>2039 Weyer Ave, Norwood, OH 45212</p>
-          <p><strong>Friday Prayer (Jummah):</strong> Every Friday, 12:30 PM to 3:00 PM</p>
-          <p>Our masjid is open to everyone — anyone can come and pray. Parking beside the building.</p>
-          <p><a class="btn green" href="https://www.google.com/maps/search/?api=1&query=2039+Weyer+Ave%2C+Norwood%2C+OH+45212" target="_blank" rel="noopener">Get Directions</a></p>
-          <p><strong>Follow the Kurel</strong><br><a class="foot-ig" href="https://www.instagram.com/koureltoubacincinnatiohio" target="_blank" rel="noopener">Instagram: @koureltoubacincinnatiohio</a><br><a class="foot-ig" href="https://youtube.com/@koureltoubacincinnati" target="_blank" rel="noopener">YouTube: @koureltoubacincinnati</a><br><a class="foot-ig" href="https://www.facebook.com/profile.php?id=100083119046932" target="_blank" rel="noopener">Facebook: Kourel Qassida ToubaCincinnati</a></p>
-          <div class="contact-social"><a class="btn ig" href="https://www.instagram.com/koureltoubacincinnatiohio" target="_blank" rel="noopener" aria-label="Follow @koureltoubacincinnatiohio on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.15" fill="currentColor" stroke="none"/></svg>Instagram</a><a class="btn ig" href="https://youtube.com/@koureltoubacincinnati" target="_blank" rel="noopener" aria-label="Watch @koureltoubacincinnati on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.2v5.6L15 12z" fill="currentColor" stroke="none"/></svg>YouTube</a><a class="btn ig" href="https://www.facebook.com/profile.php?id=100083119046932" target="_blank" rel="noopener" aria-label="Follow Kourel Qassida ToubaCincinnati on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z" fill="currentColor" stroke="none"/></svg>Facebook</a></div>
-          <p class="note">Phone and email contact details will be added here once confirmed by the organization.</p>
-        </div>
-        <div class="card">
-          <h3>Contact us</h3>
-          <form id="contactForm" style="margin-top:14px">
-            <div class="two">
-              <div class="field"><label for="firstName">First name</label><input id="firstName" name="firstName" autocomplete="given-name" required></div>
-              <div class="field"><label for="lastName">Last name</label><input id="lastName" name="lastName" autocomplete="family-name"></div>
-            </div>
-            <div class="two">
-              <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"></div>
-              <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
-            </div>
-            <div class="field"><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
-            <div>
-              <button type="submit" class="btn green">Prepare message</button>
-            </div>
-            <div class="output" id="contactOutput" aria-live="polite"></div>
-            <div id="contactCopyWrap" hidden>
-              <button type="button" class="btn green" data-copy="contactOutput">Copy message</button>
-              <span class="note" data-copy-status></span>
-            </div>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-    <section id="privacy" aria-label="Privacy Policy">
+    <section id="privacy" data-tab="privacy" aria-label="Privacy Policy">
     <div class="wrap">
       <div class="card legal-card">
         <span class="tag gold">Website &amp; App</span>
@@ -1038,7 +1089,7 @@ footer nav a{color:var(--green-dark)}
         <div class="legal-meta">
           <p><strong>Effective date:</strong> December 22, 2026 · <strong>Last updated:</strong> December 22, 2026</p>
           <p><strong>Who we are:</strong> Dahira Touba Cincinnati (Keur Serigne Touba Cincinnati), 2039 Weyer Ave, Norwood, OH 45212, USA. The mobile app is developed for the Dahira by CK Tech Limited LLC.</p>
-          <p><strong>Official links:</strong> <a href="https://dahiratoubacincinnati.com/#privacy">dahiratoubacincinnati.com/#privacy</a> · <a href="https://dahiratoubacincinnati.com/#terms">dahiratoubacincinnati.com/#terms</a></p>
+          <p><strong>Official links:</strong> <a href="https://dahiratoubacincinnati.com/privacy">dahiratoubacincinnati.com/#privacy</a> · <a href="https://dahiratoubacincinnati.com/terms">dahiratoubacincinnati.com/#terms</a></p>
         </div>
         <div class="lang-row" role="group" aria-label="Privacy policy language">
           <button type="button" class="lang-btn" data-legal-lang="en" data-legal-scope="privacy" aria-pressed="true">English</button>
@@ -1100,7 +1151,7 @@ footer nav a{color:var(--green-dark)}
           <p>The Services link to Instagram, YouTube, Facebook and Google Maps. Those services have their own privacy policies; we are not responsible for their practices.</p>
 
           <h3>10. Changes to this policy</h3>
-          <p>We may update this policy as the app and website grow. The updated version will be posted at <a href="https://dahiratoubacincinnati.com/#privacy">dahiratoubacincinnati.com/#privacy</a> with a new “last updated” date. Continued use after an update means you accept the updated policy.</p>
+          <p>We may update this policy as the app and website grow. The updated version will be posted at <a href="https://dahiratoubacincinnati.com/privacy">dahiratoubacincinnati.com/#privacy</a> with a new “last updated” date. Continued use after an update means you accept the updated policy.</p>
         </div>
 
         <div data-legal-panel="privacy-fr" lang="fr" hidden>
@@ -1137,12 +1188,12 @@ footer nav a{color:var(--green-dark)}
           <h3>9. Liens externes</h3>
           <p>Instagram, YouTube, Facebook et Google Maps ont leurs propres politiques de confidentialité.</p>
           <h3>10. Modifications</h3>
-          <p>Toute mise à jour sera publiée sur <a href="https://dahiratoubacincinnati.com/#privacy">dahiratoubacincinnati.com/#privacy</a> avec une nouvelle date. L’utilisation continue vaut acceptation.</p>
+          <p>Toute mise à jour sera publiée sur <a href="https://dahiratoubacincinnati.com/privacy">dahiratoubacincinnati.com/#privacy</a> avec une nouvelle date. L’utilisation continue vaut acceptation.</p>
         </div>
       </div>
     </div>
   </section>
-  <section id="terms" aria-label="Terms and Conditions">
+  <section id="terms" data-tab="terms" aria-label="Terms and Conditions">
     <div class="wrap">
       <div class="card legal-card">
         <span class="tag gold">Website &amp; App</span>
@@ -1151,7 +1202,7 @@ footer nav a{color:var(--green-dark)}
         <div class="legal-meta">
           <p><strong>Effective date:</strong> December 22, 2026 · <strong>Last updated:</strong> December 22, 2026</p>
           <p><strong>Operator:</strong> Dahira Touba Cincinnati (Keur Serigne Touba Cincinnati), 2039 Weyer Ave, Norwood, OH 45212, USA. App developed for the Dahira by CK Tech Limited LLC.</p>
-          <p><strong>Official links:</strong> <a href="https://dahiratoubacincinnati.com/#terms">dahiratoubacincinnati.com/#terms</a> · <a href="https://dahiratoubacincinnati.com/#privacy">dahiratoubacincinnati.com/#privacy</a></p>
+          <p><strong>Official links:</strong> <a href="https://dahiratoubacincinnati.com/terms">dahiratoubacincinnati.com/#terms</a> · <a href="https://dahiratoubacincinnati.com/privacy">dahiratoubacincinnati.com/#privacy</a></p>
         </div>
         <div class="lang-row" role="group" aria-label="Terms language">
           <button type="button" class="lang-btn" data-legal-lang="en" data-legal-scope="terms" aria-pressed="true">English</button>
@@ -1159,7 +1210,7 @@ footer nav a{color:var(--green-dark)}
         </div>
 
         <div data-legal-panel="terms-en">
-          <p>By using the Dahira Touba Cincinnati website at <strong>dahiratoubacincinnati.com</strong> or the Dahira Touba Cincinnati mobile app (the “Services”), you agree to these Terms &amp; Conditions and to our <a href="https://dahiratoubacincinnati.com/privacy">Privacy Policy</a>. If you do not agree, please do not use the Services.</p>
+          <p>By using the Dahira Touba Cincinnati website at <strong>dahiratoubacincinnati.com</strong> or the Dahira Touba Cincinnati mobile app (the “Services”), you agree to these Terms &amp; Conditions and to our <a href="#privacy">Privacy Policy</a>. If you do not agree, please do not use the Services.</p>
 
           <h3>1. What the Services are</h3>
           <p>The Services share community information: masjid and Jummah prayer information, prayer times and Qibla, Quran reading and listening, Khassida texts and recitations, events, community programs, donation causes (including Touba Ci Kanam), join/help requests, and Ask &amp; Learn educational answers, in English and French. Features may change, be added, or be removed as the community’s needs grow.</p>
@@ -1199,11 +1250,11 @@ footer nav a{color:var(--green-dark)}
           <p>To the fullest extent allowed by law, Dahira Touba Cincinnati and CK Tech Limited LLC are not liable for indirect, incidental or consequential damages arising from use of the Services. Nothing in these Terms limits liability that cannot be limited by law.</p>
 
           <h3>10. Changes, governing law and contact</h3>
-          <p>We may update these Terms; the current version will always be posted at <a href="https://dahiratoubacincinnati.com/#terms">dahiratoubacincinnati.com/#terms</a> with its effective date. Continued use after an update means you accept the updated Terms. These Terms are governed by the laws of the <strong>State of Ohio, USA</strong>. Questions: use the <a href="#contact">contact form</a> or write to Dahira Touba Cincinnati, 2039 Weyer Ave, Norwood, OH 45212, USA.</p>
+          <p>We may update these Terms; the current version will always be posted at <a href="https://dahiratoubacincinnati.com/terms">dahiratoubacincinnati.com/#terms</a> with its effective date. Continued use after an update means you accept the updated Terms. These Terms are governed by the laws of the <strong>State of Ohio, USA</strong>. Questions: use the <a href="#contact">contact form</a> or write to Dahira Touba Cincinnati, 2039 Weyer Ave, Norwood, OH 45212, USA.</p>
         </div>
 
         <div data-legal-panel="terms-fr" lang="fr" hidden>
-          <p>En utilisant le site <strong>dahiratoubacincinnati.com</strong> ou l’application mobile Dahira Touba Cincinnati (les « Services »), vous acceptez ces conditions et notre <a href="https://dahiratoubacincinnati.com/privacy">politique de confidentialité</a>. Sinon, veuillez ne pas utiliser les Services.</p>
+          <p>En utilisant le site <strong>dahiratoubacincinnati.com</strong> ou l’application mobile Dahira Touba Cincinnati (les « Services »), vous acceptez ces conditions et notre <a href="#privacy">politique de confidentialité</a>. Sinon, veuillez ne pas utiliser les Services.</p>
           <h3>1. Les Services</h3>
           <p>Informations de la communauté : mosquée et prière du vendredi (Jummah), horaires de prière et Qibla, lecture et écoute du Coran, textes et récitations des Khassidas, événements, programmes, causes de don (dont Touba Ci Kanam), demandes d’adhésion et d’aide, et réponses éducatives Ask &amp; Learn, en anglais et en français. Les fonctions peuvent évoluer.</p>
           <h3>2. Horaires, dates et contenu religieux</h3>
@@ -1233,7 +1284,7 @@ footer nav a{color:var(--green-dark)}
           <h3>9. Limitation de responsabilité</h3>
           <p>Dans la mesure permise par la loi, Dahira Touba Cincinnati et CK Tech Limited LLC ne sont pas responsables des dommages indirects ou consécutifs liés à l’utilisation des Services.</p>
           <h3>10. Modifications, droit applicable et contact</h3>
-          <p>La version en vigueur est publiée sur <a href="https://dahiratoubacincinnati.com/#terms">dahiratoubacincinnati.com/#terms</a>. L’utilisation continue vaut acceptation. Ces conditions sont régies par les lois de l’<strong>État de l’Ohio, États-Unis</strong>. Contact : <a href="#contact">formulaire de contact</a> ou Dahira Touba Cincinnati, 2039 Weyer Ave, Norwood, OH 45212, USA.</p>
+          <p>La version en vigueur est publiée sur <a href="https://dahiratoubacincinnati.com/terms">dahiratoubacincinnati.com/#terms</a>. L’utilisation continue vaut acceptation. Ces conditions sont régies par les lois de l’<strong>État de l’Ohio, États-Unis</strong>. Contact : <a href="#contact">formulaire de contact</a> ou Dahira Touba Cincinnati, 2039 Weyer Ave, Norwood, OH 45212, USA.</p>
         </div>
       </div>
     </div>
@@ -1255,10 +1306,11 @@ footer nav a{color:var(--green-dark)}
 <footer>
   <div class="wrap">
     <div class="foot-brand">
-      <img src="assets/img-47b1b5da1a37.jpg" alt="Dahira Touba Cincinnati logo" loading="lazy" decoding="async">
+      <img src="assets/img-1074c5d5a0b9.jpg" alt="Dahira Touba Cincinnati logo" loading="lazy" decoding="async">
       <p><strong style="color:var(--ink)">Dahira Touba Cincinnati</strong><br>Keur Serigne Touba Cincinnati<br>2039 Weyer Ave, Norwood, OH 45212<br>Friday Prayer: Every Friday, 12:30 PM to 3:00 PM<br>Instagram: <a class="foot-ig" href="https://www.instagram.com/koureltoubacincinnatiohio" target="_blank" rel="noopener">@koureltoubacincinnatiohio</a><br>YouTube: <a class="foot-ig" href="https://youtube.com/@koureltoubacincinnati" target="_blank" rel="noopener">@koureltoubacincinnati</a><br>Facebook: <a class="foot-ig" href="https://www.facebook.com/profile.php?id=100083119046932" target="_blank" rel="noopener">Kourel Qassida ToubaCincinnati</a><br>Website: <a class="foot-ig" href="https://dahiratoubacincinnati.com/">dahiratoubacincinnati.com</a><br>&copy; Dahira Touba Cincinnati. All rights reserved.</p>
     </div>
     <nav aria-label="Footer">
+      <a href="#home">Home</a>
       <a href="#jummah">Jummah &amp; Prayer</a>
       <a href="#app">Download the App</a>
       <a href="#about">About Us</a>
@@ -1269,8 +1321,8 @@ footer nav a{color:var(--green-dark)}
       <a href="#community-events">Community Events</a>
       <a href="#charity">Charity</a>
       <a href="#contact">Contact Us</a>
-      <a href="https://dahiratoubacincinnati.com/privacy">Privacy Policy</a>
-      <a href="https://dahiratoubacincinnati.com/terms">Terms &amp; Conditions</a>
+      <a href="#privacy">Privacy Policy</a>
+      <a href="#terms">Terms &amp; Conditions</a>
       <a href="https://www.instagram.com/koureltoubacincinnatiohio" target="_blank" rel="noopener">Instagram</a>
       <a href="https://youtube.com/@koureltoubacincinnati" target="_blank" rel="noopener">YouTube</a>
       <a href="https://www.facebook.com/profile.php?id=100083119046932" target="_blank" rel="noopener">Facebook</a>
@@ -1280,22 +1332,105 @@ footer nav a{color:var(--green-dark)}
 
 <script>
 (function(){
-  // Active nav highlight
-  var links = Array.prototype.slice.call(document.querySelectorAll('header nav a'));
-  var map = {};
-  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
-  var sections = Object.keys(map).map(function(id){ return document.getElementById(id); }).filter(Boolean);
-  if ('IntersectionObserver' in window) {
-    var obs = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if (e.isIntersecting) {
-          links.forEach(function(a){ a.classList.remove('active'); });
-          if (map[e.target.id]) map[e.target.id].classList.add('active');
-        }
-      });
-    }, { rootMargin: '-35% 0px -55% 0px' });
-    sections.forEach(function(s){ obs.observe(s); });
+
+  // Tab pages: each page is its own tab. On phones the tabs live in a
+  // dropdown menu so the header stays clean. Download the App is on Home.
+  var TAB_OF = {
+    home:'home', app:'home', welcome:'home', instagram:'home',
+    jummah:'jummah', about:'about', visit:'about', work:'about',
+    'sheikh-family':'sheikh-family', programs:'programs',
+    'quran-khassida':'quran-khassida', gallery:'gallery',
+    events:'events', 'community-events':'community-events',
+    charity:'charity', contact:'contact', join:'contact',
+    privacy:'privacy', terms:'terms'
+  };
+  var TAB_ROOT = { home:'home', jummah:'jummah', about:'about',
+    'sheikh-family':'sheikh-family', programs:'programs',
+    'quran-khassida':'quran-khassida', gallery:'gallery', events:'events',
+    'community-events':'community-events', charity:'charity',
+    contact:'contact', privacy:'privacy', terms:'terms' };
+  var nav = document.getElementById('mainNav');
+  var menuBtn = document.getElementById('menuBtn');
+  var menuCurrent = document.getElementById('menuCurrent');
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll(':scope > a'));
+  var tabSections = Array.prototype.slice.call(document.querySelectorAll('section[data-tab]'));
+  var homeTitle = document.title;
+  var currentTab = 'home';
+
+  function closeMenu(){
+    nav.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
   }
+  function showPage(id, scroll){
+    if (!TAB_OF[id]) id = 'home';
+    var tab = TAB_OF[id];
+    currentTab = tab;
+    tabSections.forEach(function(sec){
+      sec.classList.toggle('tab-active', sec.getAttribute('data-tab') === tab);
+    });
+    var label = 'Home';
+    navLinks.forEach(function(a){
+      var on = a.getAttribute('href') === '#' + TAB_ROOT[tab];
+      a.classList.toggle('active', on);
+      if (on) { a.setAttribute('aria-current', 'page'); label = a.textContent.trim(); }
+      else a.removeAttribute('aria-current');
+    });
+    menuCurrent.textContent = label;
+    document.title = tab === 'home' ? homeTitle : label + ' | Dahira Touba Cincinnati';
+    closeMenu();
+    if (scroll === false) return;
+    if (id === TAB_ROOT[tab]) {
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    } else {
+      var target = document.getElementById(id);
+      if (target) target.scrollIntoView({ behavior: 'smooth' });
+    }
+  }
+  function goTo(id){
+    try { history.pushState(null, '', '#' + id); } catch (e) { /* sandboxed frame */ }
+    showPage(id);
+  }
+
+  menuBtn.addEventListener('click', function(ev){
+    ev.stopPropagation();
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  document.addEventListener('click', function(ev){
+    if (nav.classList.contains('open') && !nav.contains(ev.target)) closeMenu();
+  });
+  document.addEventListener('keydown', function(ev){
+    if (ev.key === 'Escape' && nav.classList.contains('open')) { closeMenu(); menuBtn.focus(); }
+  });
+
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(ev){
+      var id = a.getAttribute('href').slice(1);
+      if (!TAB_OF[id]) return;
+      ev.preventDefault();
+      goTo(id);
+    });
+  });
+  window.addEventListener('hashchange', function(){
+    var id = window.location.hash.slice(1);
+    if (TAB_OF[id]) showPage(id);
+  });
+  window.addEventListener('popstate', function(){
+    var id = window.location.hash.slice(1);
+    showPage(TAB_OF[id] ? id : 'home');
+  });
+
+  // First load: honour the hash, or /privacy and /terms store-listing paths.
+  (function(){
+    var id = window.location.hash.slice(1);
+    var path = window.location.pathname.replace(/\/+$/, '');
+    if (!TAB_OF[id] && /\/(privacy|terms)$/.test(path)) id = path.split('/').pop();
+    showPage(TAB_OF[id] ? id : 'home', false);
+    if (TAB_OF[id] && id !== TAB_ROOT[TAB_OF[id]]) {
+      var target = document.getElementById(id);
+      if (target) setTimeout(function(){ target.scrollIntoView(); }, 50);
+    }
+  })();
 
   // Donation pills
   var freq = 'One time', amount = '$50';
@@ -1321,7 +1456,7 @@ footer nav a{color:var(--green-dark)}
   document.getElementById('giveBtn').addEventListener('click', function(){
     var msg = document.getElementById('message');
     msg.value = 'Assalamu alaikum, I would like to give ' + amount + ' (' + freq.toLowerCase() + ') to Dahira Touba Cincinnati. Please share how to complete my gift. Thank you.';
-    document.getElementById('contact').scrollIntoView({ behavior:'smooth' });
+    goTo('contact');
     setTimeout(function(){ document.getElementById('firstName').focus({ preventScroll:true }); }, 600);
   });
 
@@ -1382,7 +1517,7 @@ footer nav a{color:var(--green-dark)}
     appNotifyBtn.addEventListener('click', function(){
       var msg = document.getElementById('message');
       msg.value = 'Assalamu alaikum, please let me know when the Dahira Touba Cincinnati app launches on the App Store / Google Play so I can download it. Thank you.';
-      document.getElementById('contact').scrollIntoView({ behavior:'smooth' });
+      goTo('contact');
       setTimeout(function(){ document.getElementById('firstName').focus({ preventScroll:true }); }, 600);
     });
   }
@@ -1670,13 +1805,6 @@ footer nav a{color:var(--green-dark)}
     });
   });
 
-  // Store-listing paths: /privacy and /terms land on the matching section
-  // when this page is served for those paths on dahiratoubacincinnati.com.
-  var path = window.location.pathname.replace(/\/+$/, '');
-  if (/\/(privacy|terms)$/.test(path) && !window.location.hash) {
-    var target = document.getElementById(path.split('/').pop());
-    if (target) setTimeout(function(){ target.scrollIntoView(); }, 50);
-  }
 })();
 </script>
 </body>
